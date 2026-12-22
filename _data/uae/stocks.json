@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:15:39+00:00",
+  "generated_at": "2026-12-22T19:34:59+00:00",
   "source": "Yahoo Finance via yfinance (DFM only; ADX metadata-only)",
   "coverage": {
     "dfm_total": 52,
@@ -16,26 +16,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Banks - Regional",
-      "price": 37.06,
+      "price": 36.82,
       "previous_close": 37.06,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "volume": 1422217,
-      "market_cap": 234093133824,
-      "day_high": 37.3,
+      "change": -0.24,
+      "change_pct": -0.65,
+      "volume": 1986583,
+      "market_cap": 232577138688,
+      "day_high": 37.06,
       "day_low": 36.66,
       "year_high": 38.22,
       "year_low": 25.65,
-      "pe_trailing": 9.909091,
-      "pe_forward": 8.437609,
-      "pb": 1.5919929,
+      "pe_trailing": 9.844919,
+      "pe_forward": 8.382966,
+      "pb": 1.581683,
       "dividend_yield": 2.7,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 8.122413635253906,
-          "volume": 254363
-        },
         {
           "date": "2016-12-22",
           "close": 8.122413635253906,
@@ -11718,8 +11713,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 37.060001373291016,
           "volume": 1422217
+        },
+        {
+          "date": "2026-12-22",
+          "close": 36.81999969482422,
+          "volume": 1986583
         }
       ]
     },
@@ -11732,13 +11732,13 @@
       "sector": "Utilities",
       "subsector": "Utilities - Diversified",
       "price": 2.99,
-      "previous_close": 3.0,
-      "change": -0.01,
-      "change_pct": -0.33,
-      "volume": 4160125,
+      "previous_close": 2.99,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 1735953,
       "market_cap": 149500002304,
       "day_high": 2.99,
-      "day_low": 2.94,
+      "day_low": 2.96,
       "year_high": 3.15,
       "year_low": 2.47,
       "pe_trailing": 16.61111,
@@ -16418,8 +16418,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 2.990000009536743,
           "volume": 4160125
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.990000009536743,
+          "volume": 1735953
         }
       ]
     },
@@ -16431,26 +16436,21 @@
       "currency": "AED",
       "sector": "Real Estate",
       "subsector": "Real Estate - Development",
-      "price": 14.6,
-      "previous_close": 14.52,
-      "change": 0.08,
-      "change_pct": 0.55,
-      "volume": 11302104,
-      "market_cap": 129046339584,
-      "day_high": 14.68,
-      "day_low": 14.52,
+      "price": 14.54,
+      "previous_close": 14.6,
+      "change": -0.06,
+      "change_pct": -0.41,
+      "volume": 13371537,
+      "market_cap": 128516005888,
+      "day_high": 14.64,
+      "day_low": 14.4,
       "year_high": 17.25,
       "year_low": 10.15,
-      "pe_trailing": 6.7281103,
-      "pe_forward": 6.2559185,
-      "pb": 1.3127136,
+      "pe_trailing": 6.7004604,
+      "pe_forward": 6.230209,
+      "pb": 1.3073188,
       "dividend_yield": 6.89,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 7.25,
-          "volume": 9445788
-        },
         {
           "date": "2016-12-22",
           "close": 7.25,
@@ -28128,8 +28128,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
-          "volume": 11302104
+          "close": 14.600000381469727,
+          "volume": 11302720
+        },
+        {
+          "date": "2026-12-22",
+          "close": 14.539999961853027,
+          "volume": 13371537
         }
       ]
     },
@@ -28141,19 +28146,19 @@
       "currency": "AED",
       "sector": "Real Estate",
       "subsector": "Real Estate - Development",
-      "price": 14.7,
-      "previous_close": 14.6,
-      "change": 0.1,
-      "change_pct": 0.68,
-      "volume": 279777,
-      "market_cap": 58800001024,
-      "day_high": 14.74,
-      "day_low": 14.66,
+      "price": 14.62,
+      "previous_close": 14.7,
+      "change": -0.08,
+      "change_pct": -0.54,
+      "volume": 1582293,
+      "market_cap": 58480001024,
+      "day_high": 14.7,
+      "day_low": 14.56,
       "year_high": 20.7,
       "year_low": 12.0,
-      "pe_trailing": 4.3880596,
-      "pe_forward": 3.9456096,
-      "pb": 1.3887577,
+      "pe_trailing": 4.364179,
+      "pe_forward": 3.9241369,
+      "pb": 1.3811998,
       "dividend_yield": 6.85,
       "history": [
         {
@@ -38643,8 +38648,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 14.699999809265137,
           "volume": 279777
+        },
+        {
+          "date": "2026-12-22",
+          "close": 14.619999885559082,
+          "volume": 1582293
         }
       ]
     },
@@ -38656,26 +38666,21 @@
       "currency": "AED",
       "sector": "Communication Services",
       "subsector": "Telecom Services",
-      "price": 15.22,
-      "previous_close": 15.68,
-      "change": -0.46,
-      "change_pct": -2.93,
-      "volume": 1116145,
-      "market_cap": 68990828544,
-      "day_high": 15.66,
-      "day_low": 15.12,
+      "price": 15.3,
+      "previous_close": 15.22,
+      "change": 0.08,
+      "change_pct": 0.53,
+      "volume": 1201713,
+      "market_cap": 69353463808,
+      "day_high": 15.3,
+      "day_low": 14.98,
       "year_high": 16.16,
       "year_low": 9.55,
-      "pe_trailing": 23.415386,
-      "pe_forward": 20.84846,
-      "pb": 7.2064395,
+      "pe_trailing": 23.538464,
+      "pe_forward": 20.958042,
+      "pb": 7.2443185,
       "dividend_yield": 4.21,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 6.119999885559082,
-          "volume": 143759
-        },
         {
           "date": "2016-12-22",
           "close": 6.110000133514404,
@@ -50358,8 +50363,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 15.220000267028809,
           "volume": 1116145
+        },
+        {
+          "date": "2026-12-22",
+          "close": 15.300000190734863,
+          "volume": 1201713
         }
       ]
     },
@@ -50371,26 +50381,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Banks - Regional",
-      "price": 10.02,
-      "previous_close": 9.96,
-      "change": 0.06,
-      "change_pct": 0.6,
-      "volume": 4962109,
-      "market_cap": 72415657984,
-      "day_high": 10.1,
-      "day_low": 10.0,
+      "price": 10.0,
+      "previous_close": 10.02,
+      "change": -0.02,
+      "change_pct": -0.2,
+      "volume": 4695991,
+      "market_cap": 72271110144,
+      "day_high": 10.14,
+      "day_low": 9.96,
       "year_high": 10.38,
       "year_low": 6.91,
-      "pe_trailing": 10.22449,
-      "pe_forward": 11.354238,
-      "pb": 1.6075727,
+      "pe_trailing": 10.204082,
+      "pe_forward": 11.3315735,
+      "pb": 1.6043639,
       "dividend_yield": 3.51,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 4.932497978210449,
-          "volume": 2814267
-        },
         {
           "date": "2016-12-22",
           "close": 4.941401958465576,
@@ -62063,8 +62068,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 10.020000457763672,
           "volume": 4962109
+        },
+        {
+          "date": "2026-12-22",
+          "close": 10.0,
+          "volume": 4695991
         }
       ]
     },
@@ -62077,13 +62087,13 @@
       "sector": "Financial Services",
       "subsector": "Banks - Regional",
       "price": 319.9,
-      "previous_close": 310.2,
-      "change": 9.7,
-      "change_pct": 3.13,
-      "volume": 54,
+      "previous_close": 319.9,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 191,
       "market_cap": 64175083520,
-      "day_high": 319.9,
-      "day_low": 310.2,
+      "day_high": 320.0,
+      "day_low": 311.0,
       "year_high": 339.0,
       "year_low": 198.45,
       "pe_trailing": 8.606403,
@@ -62091,11 +62101,6 @@
       "pb": 1.6306785,
       "dividend_yield": 3.29,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 53.67256546020508,
-          "volume": 904
-        },
         {
           "date": "2016-12-22",
           "close": 53.67256546020508,
@@ -73893,8 +73898,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 319.8999938964844,
           "volume": 54
+        },
+        {
+          "date": "2026-12-22",
+          "close": 319.8999938964844,
+          "volume": 191
         }
       ]
     },
@@ -73907,13 +73917,13 @@
       "sector": "Industrials",
       "subsector": "Infrastructure Operations",
       "price": 6.1,
-      "previous_close": 6.03,
-      "change": 0.07,
-      "change_pct": 1.16,
-      "volume": 2181369,
+      "previous_close": 6.1,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 2197316,
       "market_cap": 45750001664,
-      "day_high": 6.1,
-      "day_low": 6.01,
+      "day_high": 6.11,
+      "day_low": 6.08,
       "year_high": 6.85,
       "year_low": 4.96,
       "pe_trailing": 30.5,
@@ -78268,8 +78278,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 6.099999904632568,
           "volume": 2181369
+        },
+        {
+          "date": "2026-12-22",
+          "close": 6.099999904632568,
+          "volume": 2197316
         }
       ]
     },
@@ -78281,19 +78296,19 @@
       "currency": "AED",
       "sector": "Consumer Cyclical",
       "subsector": "Internet Retail",
-      "price": 1.155,
-      "previous_close": 1.16,
-      "change": -0.005,
-      "change_pct": -0.43,
-      "volume": 8766772,
-      "market_cap": 26672975872,
+      "price": 1.16,
+      "previous_close": 1.155,
+      "change": 0.005,
+      "change_pct": 0.43,
+      "volume": 9858739,
+      "market_cap": 26788442112,
       "day_high": 1.16,
-      "day_low": 1.15,
+      "day_low": 1.145,
       "year_high": 1.34,
       "year_low": 0.627,
-      "pe_trailing": 12.833332,
-      "pe_forward": 16.807335,
-      "pb": 13.100587,
+      "pe_trailing": 12.888888,
+      "pe_forward": 16.880093,
+      "pb": 13.157299,
       "dividend_yield": 5.27,
       "history": [
         {
@@ -80393,8 +80408,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.1549999713897705,
           "volume": 8766772
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.159999966621399,
+          "volume": 9858739
         }
       ]
     },
@@ -80406,26 +80426,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Banks - Regional",
-      "price": 10.08,
-      "previous_close": 10.1,
-      "change": -0.02,
-      "change_pct": -0.2,
-      "volume": 893,
-      "market_cap": 30090733568,
-      "day_high": 10.08,
-      "day_low": 10.0,
+      "price": 9.9,
+      "previous_close": 10.08,
+      "change": -0.18,
+      "change_pct": -1.79,
+      "volume": 9925,
+      "market_cap": 29553399808,
+      "day_high": 10.0,
+      "day_low": 9.9,
       "year_high": 10.5,
       "year_low": 8.45,
-      "pe_trailing": 8.615385,
-      "pe_forward": 8.330578,
-      "pb": 1.7310665,
+      "pe_trailing": 8.461538,
+      "pe_forward": 8.181818,
+      "pb": 1.7001545,
       "dividend_yield": 5.8,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 4.8821702003479,
-          "volume": 0
-        },
         {
           "date": "2016-12-22",
           "close": 4.8821702003479,
@@ -92153,8 +92168,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 10.079999923706055,
           "volume": 893
+        },
+        {
+          "date": "2026-12-22",
+          "close": 9.899999618530273,
+          "volume": 9925
         }
       ]
     },
@@ -92166,26 +92186,21 @@
       "currency": "AED",
       "sector": "Industrials",
       "subsector": "Airlines",
-      "price": 5.25,
-      "previous_close": 5.32,
-      "change": -0.07,
-      "change_pct": -1.32,
-      "volume": 1396193,
-      "market_cap": 24500174848,
-      "day_high": 5.32,
-      "day_low": 5.23,
+      "price": 5.3,
+      "previous_close": 5.25,
+      "change": 0.05,
+      "change_pct": 0.95,
+      "volume": 1054731,
+      "market_cap": 24733509632,
+      "day_high": 5.3,
+      "day_low": 5.22,
       "year_high": 6.03,
       "year_low": 3.87,
-      "pe_trailing": 22.826086,
-      "pe_forward": 17.133347,
-      "pb": 2.9982867,
+      "pe_trailing": 23.043478,
+      "pe_forward": 17.296522,
+      "pb": 3.0268419,
       "dividend_yield": 5.64,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.3300000429153442,
-          "volume": 755111
-        },
         {
           "date": "2016-12-22",
           "close": 1.309999942779541,
@@ -103863,8 +103878,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 5.25,
           "volume": 1396193
+        },
+        {
+          "date": "2026-12-22",
+          "close": 5.300000190734863,
+          "volume": 1054731
         }
       ]
     },
@@ -103876,19 +103896,19 @@
       "currency": "AED",
       "sector": "Industrials",
       "subsector": "Infrastructure Operations",
-      "price": 6.9,
-      "previous_close": 7.0,
-      "change": -0.1,
-      "change_pct": -1.43,
-      "volume": 959972,
-      "market_cap": 20698548224,
-      "day_high": 7.05,
-      "day_low": 6.87,
+      "price": 6.88,
+      "previous_close": 6.9,
+      "change": -0.02,
+      "change_pct": -0.29,
+      "volume": 757344,
+      "market_cap": 20638552064,
+      "day_high": 6.89,
+      "day_low": 6.81,
       "year_high": 7.1,
       "year_low": 4.38,
-      "pe_trailing": 28.750002,
-      "pe_forward": 25.272875,
-      "pb": 28.750002,
+      "pe_trailing": 28.666668,
+      "pe_forward": 25.19962,
+      "pb": 28.666668,
       "dividend_yield": 3.31,
       "history": [
         {
@@ -106703,8 +106723,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 6.900000095367432,
           "volume": 959972
+        },
+        {
+          "date": "2026-12-22",
+          "close": 6.880000114440918,
+          "volume": 757344
         }
       ]
     },
@@ -106716,19 +106741,19 @@
       "currency": "AED",
       "sector": "Real Estate",
       "subsector": "Real Estate Services",
-      "price": 3.46,
-      "previous_close": 3.43,
-      "change": 0.03,
-      "change_pct": 0.87,
-      "volume": 1216390,
-      "market_cap": 17300000768,
-      "day_high": 3.48,
-      "day_low": 3.43,
+      "price": 3.43,
+      "previous_close": 3.46,
+      "change": -0.03,
+      "change_pct": -0.87,
+      "volume": 414035,
+      "market_cap": 17150000128,
+      "day_high": 3.49,
+      "day_low": 3.4,
       "year_high": 4.15,
       "year_low": 3.06,
-      "pe_trailing": 7.8636365,
-      "pe_forward": 9.811985,
-      "pb": 2.0995145,
+      "pe_trailing": 7.7954545,
+      "pe_forward": 9.72691,
+      "pb": 2.0813107,
       "dividend_yield": 5.13,
       "history": [
         {
@@ -111333,8 +111358,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 3.4600000381469727,
           "volume": 1216390
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3.430000066757202,
+          "volume": 414035
         }
       ]
     },
@@ -111346,19 +111376,19 @@
       "currency": "AED",
       "sector": "Real Estate",
       "subsector": "REIT - Residential",
-      "price": 1.325,
-      "previous_close": 1.345,
-      "change": -0.02,
-      "change_pct": -1.49,
-      "volume": 2064279,
-      "market_cap": 17225000960,
-      "day_high": 1.36,
-      "day_low": 1.315,
+      "price": 1.31,
+      "previous_close": 1.325,
+      "change": -0.015,
+      "change_pct": -1.13,
+      "volume": 4183881,
+      "market_cap": 17029998592,
+      "day_high": 1.33,
+      "day_low": 1.3,
       "year_high": 1.44,
       "year_low": 1.09,
-      "pe_trailing": 8.281251,
-      "pe_forward": 6.5027485,
-      "pb": 0.76280946,
+      "pe_trailing": 8.1875,
+      "pe_forward": 6.429132,
+      "pb": 0.7541738,
       "dividend_yield": 6.39,
       "history": [
         {
@@ -112978,8 +113008,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.3250000476837158,
           "volume": 2064279
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.309999942779541,
+          "volume": 4183881
         }
       ]
     },
@@ -112991,19 +113026,19 @@
       "currency": "AED",
       "sector": "Utilities",
       "subsector": "Utilities - Regulated Water",
-      "price": 1.675,
-      "previous_close": 1.695,
-      "change": -0.02,
-      "change_pct": -1.18,
-      "volume": 2782167,
-      "market_cap": 16749999104,
+      "price": 1.67,
+      "previous_close": 1.675,
+      "change": -0.005,
+      "change_pct": -0.3,
+      "volume": 2456794,
+      "market_cap": 16699999232,
       "day_high": 1.69,
       "day_low": 1.66,
       "year_high": 1.96,
       "year_low": 1.48,
-      "pe_trailing": 15.227272,
-      "pe_forward": 14.561419,
-      "pb": 5.2507834,
+      "pe_trailing": 15.181818,
+      "pe_forward": 14.517952,
+      "pb": 5.2351093,
       "dividend_yield": 5.16,
       "history": [
         {
@@ -117218,8 +117253,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.6749999523162842,
           "volume": 2782167
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.6699999570846558,
+          "volume": 2456794
         }
       ]
     },
@@ -117232,13 +117272,13 @@
       "sector": "Real Estate",
       "subsector": "Real Estate - Development",
       "price": 4.19,
-      "previous_close": 4.18,
-      "change": 0.01,
-      "change_pct": 0.24,
-      "volume": 2055506,
+      "previous_close": 4.19,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 752736,
       "market_cap": 17815963648,
-      "day_high": 4.19,
-      "day_low": 4.13,
+      "day_high": 4.2,
+      "day_low": 4.15,
       "year_high": 4.35,
       "year_low": 3.24,
       "pe_trailing": 11.638888,
@@ -117246,11 +117286,6 @@
       "pb": 1.1981698,
       "dividend_yield": 5.98,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 2.2476189136505127,
-          "volume": 2980405
-        },
         {
           "date": "2016-12-22",
           "close": 2.2571420669555664,
@@ -128928,8 +128963,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 4.190000057220459,
           "volume": 2055506
+        },
+        {
+          "date": "2026-12-22",
+          "close": 4.190000057220459,
+          "volume": 752736
         }
       ]
     },
@@ -128941,26 +128981,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Financial Data & Stock Exchanges",
-      "price": 1.535,
-      "previous_close": 1.53,
-      "change": 0.005,
-      "change_pct": 0.33,
-      "volume": 3533278,
-      "market_cap": 12273496064,
-      "day_high": 1.545,
-      "day_low": 1.525,
+      "price": 1.52,
+      "previous_close": 1.535,
+      "change": -0.015,
+      "change_pct": -0.98,
+      "volume": 3788216,
+      "market_cap": 12153560064,
+      "day_high": 1.535,
+      "day_low": 1.5,
       "year_high": 1.78,
       "year_low": 1.23,
-      "pe_trailing": 19.1875,
-      "pe_forward": 18.536407,
-      "pb": 1.3232759,
+      "pe_trailing": 19.0,
+      "pe_forward": 18.35527,
+      "pb": 1.3103448,
       "dividend_yield": 4.25,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.2699999809265137,
-          "volume": 5969820
-        },
         {
           "date": "2016-12-22",
           "close": 1.2599999904632568,
@@ -140638,8 +140673,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.534999966621399,
           "volume": 3533278
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.5199999809265137,
+          "volume": 3788216
         }
       ]
     },
@@ -140651,26 +140691,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Banks - Regional",
-      "price": 1.57,
-      "previous_close": 1.56,
-      "change": 0.01,
-      "change_pct": 0.64,
-      "volume": 1108903,
-      "market_cap": 5423154688,
-      "day_high": 1.585,
-      "day_low": 1.545,
+      "price": 1.585,
+      "previous_close": 1.57,
+      "change": 0.015,
+      "change_pct": 0.96,
+      "volume": 2734436,
+      "market_cap": 5474968064,
+      "day_high": 1.605,
+      "day_low": 1.565,
       "year_high": 2.34,
       "year_low": 1.475,
-      "pe_trailing": 9.812501,
-      "pe_forward": 10.466666,
-      "pb": 1.4105128,
+      "pe_trailing": 9.90625,
+      "pe_forward": 10.566667,
+      "pb": 1.423989,
       "dividend_yield": 5.06,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.3232430219650269,
-          "volume": 34207223
-        },
         {
           "date": "2016-12-22",
           "close": 1.3095300197601318,
@@ -152353,8 +152388,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.5700000524520874,
           "volume": 1108903
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.5850000381469727,
+          "volume": 2734436
         }
       ]
     },
@@ -152366,26 +152406,21 @@
       "currency": "AED",
       "sector": "Utilities",
       "subsector": "Utilities - Regulated Water",
-      "price": 2.73,
-      "previous_close": 2.76,
-      "change": -0.03,
-      "change_pct": -1.09,
-      "volume": 1411377,
-      "market_cap": 7767589888,
-      "day_high": 2.86,
-      "day_low": 2.73,
+      "price": 2.64,
+      "previous_close": 2.73,
+      "change": -0.09,
+      "change_pct": -3.3,
+      "volume": 842661,
+      "market_cap": 7511515648,
+      "day_high": 2.73,
+      "day_low": 2.63,
       "year_high": 3.2,
       "year_low": 2.14,
-      "pe_trailing": 22.75,
-      "pe_forward": 15.305264,
-      "pb": 1.2511458,
+      "pe_trailing": 22.000002,
+      "pe_forward": 14.800695,
+      "pb": 1.2098993,
       "dividend_yield": 4.17,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.956521987915039,
-          "volume": 1481047
-        },
         {
           "date": "2016-12-22",
           "close": 1.956521987915039,
@@ -164073,8 +164108,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
-          "volume": 1411377
+          "close": 2.7300000190734863,
+          "volume": 1430270
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.640000104904175,
+          "volume": 842661
         }
       ]
     },
@@ -164087,12 +164127,12 @@
       "sector": "Industrials",
       "subsector": "Engineering & Construction",
       "price": 1.47,
-      "previous_close": 1.475,
-      "change": -0.005,
-      "change_pct": -0.34,
-      "volume": 371702,
+      "previous_close": 1.47,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 4210630,
       "market_cap": 7350000128,
-      "day_high": 1.475,
+      "day_high": 1.515,
       "day_low": 1.45,
       "year_high": 1.85,
       "year_low": 1.155,
@@ -165318,8 +165358,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.4700000286102295,
           "volume": 371702
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.4700000286102295,
+          "volume": 4210630
         }
       ]
     },
@@ -165355,19 +165400,19 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Capital Markets",
-      "price": 0.95,
-      "previous_close": 0.965,
-      "change": -0.015,
-      "change_pct": -1.55,
-      "volume": 384066,
-      "market_cap": 7125000192,
-      "day_high": 0.964,
-      "day_low": 0.949,
+      "price": 0.96,
+      "previous_close": 0.95,
+      "change": 0.01,
+      "change_pct": 1.05,
+      "volume": 561637,
+      "market_cap": 7200000000,
+      "day_high": 0.96,
+      "day_low": 0.933,
       "year_high": 1.01,
       "year_low": 0.893,
-      "pe_trailing": 23.75,
+      "pe_trailing": 24.0,
       "pe_forward": null,
-      "pb": 3.696498,
+      "pb": 3.7354085,
       "dividend_yield": 8.21,
       "history": [
         {
@@ -169182,8 +169227,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 0.949999988079071,
           "volume": 384066
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.9599999785423279,
+          "volume": 561637
         }
       ]
     },
@@ -169210,11 +169260,6 @@
       "pb": 12.068966,
       "dividend_yield": 2.12,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.3769220113754272,
-          "volume": 0
-        },
         {
           "date": "2016-12-22",
           "close": 1.3769220113754272,
@@ -181054,6 +181099,11 @@
           "date": "2026-12-17",
           "close": 2.799999952316284,
           "volume": 3000
+        },
+        {
+          "date": "2026-12-21",
+          "close": 2.799999952316284,
+          "volume": 2000
         }
       ]
     },
@@ -181065,26 +181115,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Banks - Regional",
-      "price": 2.22,
-      "previous_close": 2.19,
-      "change": 0.03,
-      "change_pct": 1.37,
-      "volume": 233514,
-      "market_cap": 7049234432,
+      "price": 2.23,
+      "previous_close": 2.22,
+      "change": 0.01,
+      "change_pct": 0.45,
+      "volume": 143271,
+      "market_cap": 7080987648,
       "day_high": 2.23,
-      "day_low": 2.2,
+      "day_low": 2.19,
       "year_high": 2.23,
       "year_low": 1.86,
-      "pe_trailing": 20.181818,
+      "pe_trailing": 20.272728,
       "pe_forward": null,
-      "pb": 11.212121,
+      "pb": 11.262627,
       "dividend_yield": 3.3,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 0.6338469982147217,
-          "volume": 1561955
-        },
         {
           "date": "2016-12-22",
           "close": 0.6405900120735168,
@@ -192827,8 +192872,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 2.2200000286102295,
           "volume": 233514
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.2300000190734863,
+          "volume": 143271
         }
       ]
     },
@@ -192840,19 +192890,19 @@
       "currency": "AED",
       "sector": "Industrials",
       "subsector": "Railroads",
-      "price": 2.54,
-      "previous_close": 2.55,
-      "change": -0.01,
-      "change_pct": -0.39,
-      "volume": 336277,
-      "market_cap": 6342769664,
-      "day_high": 2.55,
-      "day_low": 2.51,
+      "price": 2.49,
+      "previous_close": 2.54,
+      "change": -0.05,
+      "change_pct": -1.97,
+      "volume": 1356637,
+      "market_cap": 6217912320,
+      "day_high": 2.52,
+      "day_low": 2.45,
       "year_high": 2.89,
       "year_low": 1.97,
-      "pe_trailing": 31.75,
-      "pe_forward": 20.758417,
-      "pb": 13.956044,
+      "pe_trailing": 31.125,
+      "pe_forward": 20.349789,
+      "pb": 13.681319,
       "dividend_yield": 2.23,
       "history": [
         {
@@ -195967,8 +196017,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 2.5399999618530273,
           "volume": 336277
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.490000009536743,
+          "volume": 1356637
         }
       ]
     },
@@ -195981,13 +196036,13 @@
       "sector": "Consumer Defensive",
       "subsector": "Grocery Stores",
       "price": 1.33,
-      "previous_close": 1.35,
-      "change": -0.02,
-      "change_pct": -1.48,
-      "volume": 1292820,
+      "previous_close": 1.33,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 1119215,
       "market_cap": 4788000256,
-      "day_high": 1.35,
-      "day_low": 1.32,
+      "day_high": 1.33,
+      "day_low": 1.295,
       "year_high": 1.62,
       "year_low": 1.08,
       "pe_trailing": 13.3,
@@ -198687,8 +198742,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.3300000429153442,
           "volume": 1292820
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.3300000429153442,
+          "volume": 1119215
         }
       ]
     },
@@ -198700,26 +198760,21 @@
       "currency": "AED",
       "sector": "Industrials",
       "subsector": "Airports & Air Services",
-      "price": 1.735,
+      "price": 1.73,
       "previous_close": 1.735,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "volume": 201,
-      "market_cap": 4301965312,
-      "day_high": 1.735,
-      "day_low": 1.735,
+      "change": -0.005,
+      "change_pct": -0.29,
+      "volume": 1465,
+      "market_cap": 4289568000,
+      "day_high": 1.73,
+      "day_low": 1.73,
       "year_high": 2.07,
       "year_low": 1.4,
       "pe_trailing": null,
       "pe_forward": null,
-      "pb": 7.289916,
+      "pb": 7.2689075,
       "dividend_yield": 1.36,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.0868029594421387,
-          "volume": 0
-        },
         {
           "date": "2016-12-22",
           "close": 1.0868029594421387,
@@ -210554,6 +210609,16 @@
           "date": "2026-12-17",
           "close": 1.7350000143051147,
           "volume": 201
+        },
+        {
+          "date": "2026-12-21",
+          "close": 1.7350000143051147,
+          "volume": 201
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.7300000190734863,
+          "volume": 1465
         }
       ]
     },
@@ -210565,26 +210630,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Banks - Regional",
-      "price": 1.53,
-      "previous_close": 1.52,
+      "price": 1.54,
+      "previous_close": 1.53,
       "change": 0.01,
-      "change_pct": 0.66,
-      "volume": 294869,
-      "market_cap": 4162768640,
-      "day_high": 1.54,
-      "day_low": 1.515,
+      "change_pct": 0.65,
+      "volume": 1147168,
+      "market_cap": 4189976320,
+      "day_high": 1.555,
+      "day_low": 1.53,
       "year_high": 1.66,
       "year_low": 1.28,
-      "pe_trailing": 9.5625,
+      "pe_trailing": 9.625,
       "pe_forward": null,
-      "pb": 0.94561183,
+      "pb": 0.9517923,
       "dividend_yield": 6.04,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.110069990158081,
-          "volume": 154935
-        },
         {
           "date": "2016-12-22",
           "close": 1.110069990158081,
@@ -222282,8 +222342,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
-          "volume": 294869
+          "close": 1.5299999713897705,
+          "volume": 313066
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.5399999618530273,
+          "volume": 1147168
         }
       ]
     },
@@ -222295,19 +222360,19 @@
       "currency": "AED",
       "sector": "Consumer Cyclical",
       "subsector": "Department Stores",
-      "price": 2.19,
-      "previous_close": 2.2,
+      "price": 2.18,
+      "previous_close": 2.19,
       "change": -0.01,
-      "change_pct": -0.45,
-      "volume": 118813,
-      "market_cap": 3822798848,
-      "day_high": 2.21,
+      "change_pct": -0.46,
+      "volume": 50590,
+      "market_cap": 3805342976,
+      "day_high": 2.2,
       "day_low": 2.17,
       "year_high": 2.37,
       "year_low": 2.02,
-      "pe_trailing": 10.95,
+      "pe_trailing": 10.900001,
       "pe_forward": null,
-      "pb": 1.48374,
+      "pb": 1.4769648,
       "dividend_yield": 6.36,
       "history": [
         {
@@ -226812,8 +226877,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 2.190000057220459,
           "volume": 118813
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.180000066757202,
+          "volume": 50590
         }
       ]
     },
@@ -226825,26 +226895,21 @@
       "currency": "AED",
       "sector": "Real Estate",
       "subsector": "Real Estate - Development",
-      "price": 0.93,
-      "previous_close": 0.929,
-      "change": 0.001,
-      "change_pct": 0.11,
-      "volume": 18126723,
-      "market_cap": 4069529088,
-      "day_high": 0.948,
-      "day_low": 0.927,
+      "price": 0.912,
+      "previous_close": 0.93,
+      "change": -0.018,
+      "change_pct": -1.94,
+      "volume": 8927044,
+      "market_cap": 3990764032,
+      "day_high": 0.931,
+      "day_low": 0.912,
       "year_high": 1.12,
       "year_low": 0.686,
-      "pe_trailing": 6.2,
-      "pe_forward": 4.894737,
-      "pb": 0.6971514,
+      "pe_trailing": 6.08,
+      "pe_forward": 4.8,
+      "pb": 0.6836582,
       "dividend_yield": 5.38,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 0.8054640293121338,
-          "volume": 19326529
-        },
         {
           "date": "2016-12-22",
           "close": 0.8054640293121338,
@@ -238532,8 +238597,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 0.9300000071525574,
           "volume": 18126723
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.9120000004768372,
+          "volume": 8927044
         }
       ]
     },
@@ -238545,26 +238615,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Asset Management",
-      "price": 1.615,
-      "previous_close": 1.59,
-      "change": 0.025,
-      "change_pct": 1.57,
-      "volume": 775986,
-      "market_cap": 3977919488,
+      "price": 1.63,
+      "previous_close": 1.615,
+      "change": 0.015,
+      "change_pct": 0.93,
+      "volume": 815657,
+      "market_cap": 4014866176,
       "day_high": 1.64,
       "day_low": 1.6,
       "year_high": 1.66,
       "year_low": 1.16,
-      "pe_trailing": 23.071428,
-      "pe_forward": 26.916668,
-      "pb": 1.4789377,
+      "pe_trailing": 23.285713,
+      "pe_forward": 27.166668,
+      "pb": 1.492674,
       "dividend_yield": 6.29,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 0.9399999976158142,
-          "volume": 8205104
-        },
         {
           "date": "2016-12-22",
           "close": 0.9599999785423279,
@@ -250242,8 +250307,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.6150000095367432,
           "volume": 775986
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.6299999952316284,
+          "volume": 815657
         }
       ]
     },
@@ -250255,26 +250325,21 @@
       "currency": "AED",
       "sector": "Industrials",
       "subsector": "Conglomerates",
-      "price": 0.739,
-      "previous_close": 0.717,
-      "change": 0.022,
-      "change_pct": 3.07,
-      "volume": 13210190,
-      "market_cap": 3169970176,
-      "day_high": 0.739,
-      "day_low": 0.72,
+      "price": 0.718,
+      "previous_close": 0.739,
+      "change": -0.021,
+      "change_pct": -2.84,
+      "volume": 4018417,
+      "market_cap": 3079889664,
+      "day_high": 0.738,
+      "day_low": 0.713,
       "year_high": 0.937,
       "year_low": 0.53,
-      "pe_trailing": 9.2375,
-      "pe_forward": 7.3900003,
-      "pb": 0.8925121,
+      "pe_trailing": 8.975,
+      "pe_forward": 7.18,
+      "pb": 0.8671498,
       "dividend_yield": 4.18,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.0370370149612427,
-          "volume": 53863885
-        },
         {
           "date": "2016-12-22",
           "close": 1.0277769565582275,
@@ -261952,8 +262017,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 0.7390000224113464,
           "volume": 13210190
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.7179999947547913,
+          "volume": 4018417
         }
       ]
     },
@@ -261965,19 +262035,19 @@
       "currency": "AED",
       "sector": "Consumer Defensive",
       "subsector": "Education & Training Services",
-      "price": 3.17,
-      "previous_close": 3.19,
-      "change": -0.02,
-      "change_pct": -0.63,
-      "volume": 163253,
-      "market_cap": 3166564608,
+      "price": 3.14,
+      "previous_close": 3.17,
+      "change": -0.03,
+      "change_pct": -0.95,
+      "volume": 67671,
+      "market_cap": 3136596992,
       "day_high": 3.18,
-      "day_low": 3.17,
+      "day_low": 3.14,
       "year_high": 4.36,
       "year_low": 2.71,
-      "pe_trailing": 24.384617,
-      "pe_forward": 17.291224,
-      "pb": 1.8072977,
+      "pe_trailing": 24.153849,
+      "pe_forward": 17.127584,
+      "pb": 1.7901939,
       "dividend_yield": 3.76,
       "history": [
         {
@@ -266142,8 +266212,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 3.1700000762939453,
           "volume": 163253
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3.140000104904175,
+          "volume": 67671
         }
       ]
     },
@@ -266155,26 +266230,21 @@
       "currency": "AED",
       "sector": "Consumer Defensive",
       "subsector": "Beverages - Non-Alcoholic",
-      "price": 27.02,
+      "price": 26.9,
       "previous_close": 27.02,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "volume": 1719,
-      "market_cap": 2431800064,
-      "day_high": 27.02,
-      "day_low": 27.02,
+      "change": -0.12,
+      "change_pct": -0.44,
+      "volume": 100,
+      "market_cap": 2420999936,
+      "day_high": 26.9,
+      "day_low": 26.9,
       "year_high": 37.0,
       "year_low": 18.95,
-      "pe_trailing": 13.51,
+      "pe_trailing": 13.45,
       "pe_forward": null,
-      "pb": 2.2393503,
+      "pb": 2.229405,
       "dividend_yield": 4.07,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 17.649999618530273,
-          "volume": 27572
-        },
         {
           "date": "2016-12-22",
           "close": 17.600000381469727,
@@ -277974,6 +278044,16 @@
           "date": "2026-12-17",
           "close": 27.020000457763672,
           "volume": 1719
+        },
+        {
+          "date": "2026-12-21",
+          "close": 27.020000457763672,
+          "volume": 1719
+        },
+        {
+          "date": "2026-12-22",
+          "close": 26.899999618530273,
+          "volume": 100
         }
       ]
     },
@@ -277985,26 +278065,21 @@
       "currency": "AED",
       "sector": "Industrials",
       "subsector": "Integrated Freight & Logistics",
-      "price": 1.85,
-      "previous_close": 1.895,
-      "change": -0.045,
-      "change_pct": -2.37,
-      "volume": 34976,
-      "market_cap": 2708584960,
-      "day_high": 1.86,
+      "price": 1.855,
+      "previous_close": 1.85,
+      "change": 0.005,
+      "change_pct": 0.27,
+      "volume": 24925,
+      "market_cap": 2715905536,
+      "day_high": 1.875,
       "day_low": 1.85,
-      "year_high": 2.37,
+      "year_high": 2.3,
       "year_low": 1.62,
-      "pe_trailing": 23.125,
-      "pe_forward": 23.125,
-      "pb": 1.0220995,
+      "pe_trailing": 23.1875,
+      "pe_forward": 23.1875,
+      "pb": 1.0248619,
       "dividend_yield": 0.0,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 4.010000228881836,
-          "volume": 3598917
-        },
         {
           "date": "2016-12-22",
           "close": 4.050000190734863,
@@ -289687,8 +289762,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.850000023841858,
           "volume": 34976
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.8550000190734863,
+          "volume": 24925
         }
       ]
     },
@@ -289715,11 +289795,6 @@
       "pb": 24.285713,
       "dividend_yield": 0.0,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 0.7335309982299805,
-          "volume": 19556
-        },
         {
           "date": "2016-12-22",
           "close": 0.7335309982299805,
@@ -301574,6 +301649,11 @@
           "date": "2026-12-17",
           "close": 5.949999809265137,
           "volume": 0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 5.949999809265137,
+          "volume": 0
         }
       ]
     },
@@ -301600,11 +301680,6 @@
       "pb": 0.94460493,
       "dividend_yield": 3.32,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.399999976158142,
-          "volume": 3580
-        },
         {
           "date": "2016-12-22",
           "close": 1.399999976158142,
@@ -313394,6 +313469,11 @@
           "date": "2026-12-17",
           "close": 7.519999980926514,
           "volume": 815
+        },
+        {
+          "date": "2026-12-21",
+          "close": 7.519999980926514,
+          "volume": 0
         }
       ]
     },
@@ -313405,26 +313485,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Mortgage Finance",
-      "price": 1.36,
+      "price": 1.35,
       "previous_close": 1.36,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "volume": 6550020,
-      "market_cap": 2040000000,
-      "day_high": 1.4,
-      "day_low": 1.335,
+      "change": -0.01,
+      "change_pct": -0.74,
+      "volume": 1714513,
+      "market_cap": 2025000064,
+      "day_high": 1.38,
+      "day_low": 1.34,
       "year_high": 1.93,
       "year_low": 1.05,
-      "pe_trailing": 45.333336,
+      "pe_trailing": 45.0,
       "pe_forward": null,
-      "pb": 0.81977093,
+      "pb": 0.81374323,
       "dividend_yield": 36.03,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.2599999904632568,
-          "volume": 4196099
-        },
         {
           "date": "2016-12-22",
           "close": 1.25,
@@ -325102,8 +325177,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.3600000143051147,
           "volume": 6550020
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.350000023841858,
+          "volume": 1714513
         }
       ]
     },
@@ -325130,11 +325210,6 @@
       "pb": 1.4618758,
       "dividend_yield": 5.26,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 2.9000000953674316,
-          "volume": 0
-        },
         {
           "date": "2016-12-22",
           "close": 2.9000000953674316,
@@ -336959,6 +337034,11 @@
           "date": "2026-12-17",
           "close": 19.0,
           "volume": 2230
+        },
+        {
+          "date": "2026-12-21",
+          "close": 19.0,
+          "volume": 2230
         }
       ]
     },
@@ -336970,26 +337050,21 @@
       "currency": "AED",
       "sector": "Basic Materials",
       "subsector": "Building Materials",
-      "price": 10.0,
+      "price": 9.93,
       "previous_close": 10.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "volume": 74381,
-      "market_cap": 3588000000,
-      "day_high": 10.0,
-      "day_low": 9.5,
+      "change": -0.07,
+      "change_pct": -0.7,
+      "volume": 4302,
+      "market_cap": 3562884096,
+      "day_high": 9.93,
+      "day_low": 9.7,
       "year_high": 10.0,
       "year_low": 3.66,
-      "pe_trailing": 24.390244,
+      "pe_trailing": 24.219513,
       "pe_forward": null,
-      "pb": 1.0736525,
+      "pb": 1.0661371,
       "dividend_yield": 2.5,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 2.880000114440918,
-          "volume": 0
-        },
         {
           "date": "2016-12-22",
           "close": 2.880000114440918,
@@ -348762,8 +348837,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
-          "volume": 74381
+          "close": 10.0,
+          "volume": 179982
+        },
+        {
+          "date": "2026-12-22",
+          "close": 9.930000305175781,
+          "volume": 4302
         }
       ]
     },
@@ -348775,26 +348855,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Insurance - Diversified",
-      "price": 5.74,
+      "price": 5.95,
       "previous_close": 5.74,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "volume": 2170,
-      "market_cap": 946810176,
-      "day_high": 5.74,
-      "day_low": 5.74,
+      "change": 0.21,
+      "change_pct": 3.66,
+      "volume": 200,
+      "market_cap": 981449600,
+      "day_high": 5.95,
+      "day_low": 5.95,
       "year_high": 6.61,
       "year_low": 5.23,
-      "pe_trailing": 9.258064,
+      "pe_trailing": 9.596774,
       "pe_forward": null,
-      "pb": 1.3483673,
+      "pb": 1.3976979,
       "dividend_yield": 7.84,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.6818180084228516,
-          "volume": 2530
-        },
         {
           "date": "2016-12-22",
           "close": 1.6818180084228516,
@@ -360604,6 +360679,16 @@
           "date": "2026-12-17",
           "close": 5.949999809265137,
           "volume": 800
+        },
+        {
+          "date": "2026-12-21",
+          "close": 5.739999771118164,
+          "volume": 2170
+        },
+        {
+          "date": "2026-12-22",
+          "close": 5.949999809265137,
+          "volume": 200
         }
       ]
     },
@@ -360616,9 +360701,9 @@
       "sector": "Financial Services",
       "subsector": "Capital Markets",
       "price": 2.6,
-      "previous_close": 2.59,
-      "change": 0.01,
-      "change_pct": 0.39,
+      "previous_close": 2.6,
+      "change": 0.0,
+      "change_pct": 0.0,
       "volume": 4000,
       "market_cap": 1429781120,
       "day_high": 2.6,
@@ -360630,11 +360715,6 @@
       "pb": 2.414113,
       "dividend_yield": 2.7,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.590000033378601,
-          "volume": 1020000
-        },
         {
           "date": "2016-12-22",
           "close": 1.6200000047683716,
@@ -372412,7 +372492,7 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 2.5999999046325684,
           "volume": 4000
         }
       ]
@@ -372425,26 +372505,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Asset Management",
-      "price": 0.235,
-      "previous_close": 0.219,
-      "change": 0.016,
-      "change_pct": 7.31,
-      "volume": 55621029,
-      "market_cap": 859870336,
-      "day_high": 0.24,
-      "day_low": 0.221,
+      "price": 0.229,
+      "previous_close": 0.235,
+      "change": -0.006,
+      "change_pct": -2.55,
+      "volume": 45767139,
+      "market_cap": 837916224,
+      "day_high": 0.239,
+      "day_low": 0.226,
       "year_high": 0.308,
       "year_low": 0.173,
       "pe_trailing": null,
-      "pe_forward": 3.9166667,
-      "pb": 1.4417177,
+      "pe_forward": 3.8166668,
+      "pb": 1.404908,
       "dividend_yield": 0.0,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.559999942779541,
-          "volume": 1268695
-        },
         {
           "date": "2016-12-22",
           "close": 1.5099999904632568,
@@ -384127,8 +384202,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 0.23499999940395355,
           "volume": 55621029
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2290000021457672,
+          "volume": 45767139
         }
       ]
     },
@@ -384140,26 +384220,21 @@
       "currency": "AED",
       "sector": "Consumer Defensive",
       "subsector": "Beverages - Non-Alcoholic",
-      "price": 1.565,
-      "previous_close": 1.55,
-      "change": 0.015,
-      "change_pct": 0.97,
-      "volume": 195616,
-      "market_cap": 500598240,
-      "day_high": 1.585,
-      "day_low": 1.54,
+      "price": 1.55,
+      "previous_close": 1.565,
+      "change": -0.015,
+      "change_pct": -0.96,
+      "volume": 73011,
+      "market_cap": 495800160,
+      "day_high": 1.56,
+      "day_low": 1.535,
       "year_high": 2.73,
       "year_low": 1.535,
       "pe_trailing": null,
       "pe_forward": null,
-      "pb": 1.4517627,
+      "pb": 1.4378479,
       "dividend_yield": 0.0,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 4.900000095367432,
-          "volume": 0
-        },
         {
           "date": "2016-12-22",
           "close": 4.900000095367432,
@@ -395857,8 +395932,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.565000057220459,
           "volume": 195616
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.5499999523162842,
+          "volume": 73011
         }
       ]
     },
@@ -395870,26 +395950,21 @@
       "currency": "AED",
       "sector": "Industrials",
       "subsector": "Engineering & Construction",
-      "price": 0.251,
-      "previous_close": 0.25,
-      "change": 0.001,
-      "change_pct": 0.4,
-      "volume": 10734236,
-      "market_cap": 722923456,
-      "day_high": 0.253,
-      "day_low": 0.249,
+      "price": 0.248,
+      "previous_close": 0.251,
+      "change": -0.003,
+      "change_pct": -1.2,
+      "volume": 13825068,
+      "market_cap": 714282944,
+      "day_high": 0.252,
+      "day_low": 0.247,
       "year_high": 0.313,
       "year_low": 0.207,
       "pe_trailing": null,
       "pe_forward": null,
-      "pb": 3.3918917,
+      "pb": 3.3513513,
       "dividend_yield": 0.0,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 0.47999998927116394,
-          "volume": 15472444
-        },
         {
           "date": "2016-12-22",
           "close": 0.47999998927116394,
@@ -407707,8 +407782,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
-          "volume": 10734236
+          "close": 0.25099998712539673,
+          "volume": 10767107
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.24799999594688416,
+          "volume": 13825068
         }
       ]
     },
@@ -407720,26 +407800,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Banks - Regional",
-      "price": 68.0,
-      "previous_close": 71.0,
-      "change": -3.0,
-      "change_pct": -4.23,
-      "volume": 110,
-      "market_cap": 680000000,
-      "day_high": 69.0,
-      "day_low": 68.0,
+      "price": 70.9,
+      "previous_close": 68.0,
+      "change": 2.9,
+      "change_pct": 4.26,
+      "volume": 201,
+      "market_cap": 709000000,
+      "day_high": 70.9,
+      "day_low": 69.0,
       "year_high": 73.6,
       "year_low": 39.12,
-      "pe_trailing": 22.895622,
+      "pe_trailing": 23.872055,
       "pe_forward": null,
-      "pb": 0.4678009,
+      "pb": 0.48775122,
       "dividend_yield": 0.0,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 66.2806167602539,
-          "volume": 0
-        },
         {
           "date": "2016-12-22",
           "close": 66.2806167602539,
@@ -419567,8 +419642,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 68.0,
           "volume": 110
+        },
+        {
+          "date": "2026-12-22",
+          "close": 70.9000015258789,
+          "volume": 201
         }
       ]
     },
@@ -419580,26 +419660,21 @@
       "currency": "AED",
       "sector": "Financial Services",
       "subsector": "Insurance - Diversified",
-      "price": 1.475,
-      "previous_close": 1.495,
-      "change": -0.02,
-      "change_pct": -1.34,
-      "volume": 720062,
-      "market_cap": 1209467136,
-      "day_high": 1.495,
-      "day_low": 1.475,
+      "price": 1.47,
+      "previous_close": 1.475,
+      "change": -0.005,
+      "change_pct": -0.34,
+      "volume": 1204023,
+      "market_cap": 1205367296,
+      "day_high": 1.505,
+      "day_low": 1.47,
       "year_high": 1.85,
-      "year_low": 0.386,
-      "pe_trailing": 24.583334,
+      "year_low": 0.388,
+      "pe_trailing": 24.500002,
       "pe_forward": null,
-      "pb": 2.5085034,
+      "pb": 2.5,
       "dividend_yield": 0.0,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 0.6052640080451965,
-          "volume": 3288143
-        },
         {
           "date": "2016-12-22",
           "close": 0.6181420087814331,
@@ -431287,8 +431362,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.475000023841858,
           "volume": 720062
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.4700000286102295,
+          "volume": 1204023
         }
       ]
     },
@@ -431304,9 +431384,9 @@
       "previous_close": 1.09,
       "change": 0.0,
       "change_pct": 0.0,
-      "volume": 30575,
+      "volume": 66412,
       "market_cap": 501400000,
-      "day_high": 1.1,
+      "day_high": 1.09,
       "day_low": 1.09,
       "year_high": 1.28,
       "year_low": 0.747826,
@@ -441892,8 +441972,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.090000033378601,
           "volume": 30575
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.090000033378601,
+          "volume": 66412
         }
       ]
     },
@@ -441920,11 +442005,6 @@
       "pb": 10.087913,
       "dividend_yield": 0.0,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 1.440242052078247,
-          "volume": 0
-        },
         {
           "date": "2016-12-22",
           "close": 1.440242052078247,
@@ -453789,6 +453869,11 @@
           "date": "2026-12-17",
           "close": 0.9179999828338623,
           "volume": 1059
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.9179999828338623,
+          "volume": 1059
         }
       ]
     },
@@ -453801,13 +453886,13 @@
       "sector": "Financial Services",
       "subsector": "Asset Management",
       "price": 1.92,
-      "previous_close": 1.93,
-      "change": -0.01,
-      "change_pct": -0.52,
+      "previous_close": 1.92,
+      "change": 0.0,
+      "change_pct": 0.0,
       "volume": 1434,
       "market_cap": 490490464,
       "day_high": 1.92,
-      "day_low": 1.835,
+      "day_low": 1.92,
       "year_high": 2.32,
       "year_low": 1.355769,
       "pe_trailing": null,
@@ -459482,7 +459567,7 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 1.9199999570846558,
           "volume": 1434
         }
       ]
@@ -459496,13 +459581,13 @@
       "sector": "Consumer Defensive",
       "subsector": "Packaged Foods",
       "price": 10.1,
-      "previous_close": 10.18,
-      "change": -0.08,
-      "change_pct": -0.79,
+      "previous_close": 10.1,
+      "change": 0.0,
+      "change_pct": 0.0,
       "volume": 4681,
       "market_cap": 305525024,
       "day_high": 10.1,
-      "day_low": 10.02,
+      "day_low": 10.1,
       "year_high": 14.0,
       "year_low": 10.0,
       "pe_trailing": 5.8381505,
@@ -459510,11 +459595,6 @@
       "pb": 0.8242207,
       "dividend_yield": 4.91,
       "history": [
-        {
-          "date": "2016-12-21",
-          "close": 5.150000095367432,
-          "volume": 0
-        },
         {
           "date": "2016-12-22",
           "close": 5.150000095367432,
@@ -471337,7 +471417,7 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 10.100000381469727,
           "volume": 4681
         }
       ]
@@ -471354,9 +471434,9 @@
       "previous_close": 0.192,
       "change": 0.0,
       "change_pct": 0.0,
-      "volume": 1819640,
+      "volume": 2414367,
       "market_cap": 558750720,
-      "day_high": 0.195,
+      "day_high": 0.193,
       "day_low": 0.192,
       "year_high": 0.274,
       "year_low": 0.175,
@@ -481607,8 +481687,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": null,
+          "close": 0.19200000166893005,
           "volume": 1819640
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.19200000166893005,
+          "volume": 2414367
         }
       ]
     },
