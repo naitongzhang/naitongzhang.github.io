@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:08:44+00:00",
+  "generated_at": "2027-01-01T20:20:49+00:00",
   "indices": [
     {
       "id": "DFMGI",
@@ -24383,10 +24383,10 @@
         },
         {
           "date": "2026-12-31",
-          "close": 23.299999237060547,
-          "change": 0.01,
-          "change_pct": 0.04,
-          "volume": 98263
+          "close": 23.3700008392334,
+          "change": 0.08,
+          "change_pct": 0.34,
+          "volume": 151300
         }
       ]
     },
@@ -26672,6 +26672,10 @@
         {
           "date": "2026-12-30",
           "close": 135.4697
+        },
+        {
+          "date": "2026-12-31",
+          "close": 135.84
         }
       ],
       "note": "Custom DFM basket defined in _data/uae/tickers.json under default_index. Edits to that file take effect on the next fetch."
@@ -30105,6 +30109,10 @@
         {
           "date": "2026-12-30",
           "close": 215.3298
+        },
+        {
+          "date": "2026-12-31",
+          "close": 215.4159
         }
       ],
       "note": "Proxy for official DFMGI. Daily market-cap-weighted index computed from the 52 DFM stocks' daily close prices and current market caps."

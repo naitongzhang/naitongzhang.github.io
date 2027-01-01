@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:08:41+00:00",
+  "generated_at": "2027-01-01T20:20:46+00:00",
   "source": "Yahoo Finance via yfinance (DFM only; ADX metadata-only)",
   "coverage": {
     "dfm_total": 52,
@@ -29,7 +29,7 @@
       "pe_trailing": 10.374331,
       "pe_forward": 8.833761,
       "pb": 1.6667383,
-      "dividend_yield": 2.6,
+      "dividend_yield": 2.58,
       "history": [
         {
           "date": "2017-01-02",
@@ -11718,7 +11718,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 38.79999923706055,
           "volume": 1791258
         }
       ]
@@ -11744,7 +11744,7 @@
       "pe_trailing": 16.5,
       "pe_forward": 16.584766,
       "pb": 1.6942384,
-      "dividend_yield": 4.23,
+      "dividend_yield": 4.18,
       "history": [
         {
           "date": "2022-04-12",
@@ -16453,7 +16453,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 2.9700000286102295,
           "volume": 10501517
         }
       ]
@@ -16479,7 +16479,7 @@
       "pe_trailing": 6.6392694,
       "pe_forward": 6.230209,
       "pb": 1.3073188,
-      "dividend_yield": 6.85,
+      "dividend_yield": 6.88,
       "history": [
         {
           "date": "2017-01-02",
@@ -28163,7 +28163,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 14.539999961853027,
           "volume": 10231457
         }
       ]
@@ -28189,7 +28189,7 @@
       "pe_trailing": 4.3880596,
       "pe_forward": 3.9901521,
       "pb": 1.3887577,
-      "dividend_yield": 6.81,
+      "dividend_yield": 6.8,
       "history": [
         {
           "date": "2017-11-22",
@@ -38713,7 +38713,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 14.699999809265137,
           "volume": 626456
         }
       ]
@@ -38739,7 +38739,7 @@
       "pe_trailing": 22.434782,
       "pe_forward": 21.125319,
       "pb": 7.3295455,
-      "dividend_yield": 4.32,
+      "dividend_yield": 4.26,
       "history": [
         {
           "date": "2017-01-02",
@@ -50428,7 +50428,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 15.479999542236328,
           "volume": 1033351
         }
       ]
@@ -50454,7 +50454,7 @@
       "pe_trailing": 11.510203,
       "pe_forward": 12.782015,
       "pb": 1.8097224,
-      "dividend_yield": 3.04,
+      "dividend_yield": 3.1,
       "history": [
         {
           "date": "2017-01-02",
@@ -62133,7 +62133,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 11.279999732971191,
           "volume": 11318402
         }
       ]
@@ -62156,10 +62156,10 @@
       "day_low": 304.0,
       "year_high": 339.0,
       "year_low": 198.45,
-      "pe_trailing": 8.176439,
+      "pe_trailing": 8.178639,
       "pe_forward": 8.568208,
       "pb": 1.549629,
-      "dividend_yield": 3.24,
+      "dividend_yield": 3.36,
       "history": [
         {
           "date": "2017-01-02",
@@ -73963,7 +73963,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 304.0,
           "volume": 1031
         }
       ]
@@ -73989,7 +73989,7 @@
       "pe_trailing": 30.699999,
       "pe_forward": 28.202654,
       "pb": 33.55191,
-      "dividend_yield": 3.05,
+      "dividend_yield": 3.06,
       "history": [
         {
           "date": "2022-10-03",
@@ -78373,7 +78373,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 6.139999866485596,
           "volume": 2303613
         }
       ]
@@ -78399,7 +78399,7 @@
       "pe_trailing": 12.999999,
       "pe_forward": 16.800688,
       "pb": 13.270724,
-      "dividend_yield": 5.24,
+      "dividend_yield": 5.22,
       "history": [
         {
           "date": "2024-12-10",
@@ -80533,7 +80533,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.1699999570846558,
           "volume": 13362321
         }
       ]
@@ -80559,7 +80559,7 @@
       "pe_trailing": 8.63248,
       "pe_forward": 8.347108,
       "pb": 1.7345012,
-      "dividend_yield": 5.82,
+      "dividend_yield": 5.8,
       "history": [
         {
           "date": "2017-01-02",
@@ -92293,7 +92293,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 10.100000381469727,
           "volume": 1250
         }
       ]
@@ -92319,7 +92319,7 @@
       "pe_trailing": 22.608694,
       "pe_forward": 17.157187,
       "pb": 2.9697313,
-      "dividend_yield": 5.81,
+      "dividend_yield": 5.77,
       "history": [
         {
           "date": "2017-01-02",
@@ -104003,7 +104003,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 5.199999809265137,
           "volume": 1791682
         }
       ]
@@ -104029,7 +104029,7 @@
       "pe_trailing": 27.958334,
       "pe_forward": 24.576954,
       "pb": 27.958334,
-      "dividend_yield": 3.46,
+      "dividend_yield": 3.45,
       "history": [
         {
           "date": "2024-03-21",
@@ -106878,7 +106878,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 6.710000038146973,
           "volume": 627479
         }
       ]
@@ -106904,7 +106904,7 @@
       "pe_trailing": 8.113636,
       "pe_forward": 10.172099,
       "pb": 2.1662621,
-      "dividend_yield": 5.04,
+      "dividend_yield": 4.93,
       "history": [
         {
           "date": "2022-07-06",
@@ -111543,7 +111543,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 3.569999933242798,
           "volume": 1163053
         }
       ]
@@ -111569,7 +111569,7 @@
       "pe_trailing": 8.5,
       "pe_forward": 6.674519,
       "pb": 0.78295916,
-      "dividend_yield": 6.28,
+      "dividend_yield": 6.32,
       "history": [
         {
           "date": "2025-05-28",
@@ -113223,7 +113223,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.3600000143051147,
           "volume": 1081922
         }
       ]
@@ -113249,7 +113249,7 @@
       "pe_trailing": 15.454546,
       "pe_forward": 14.778754,
       "pb": 5.3291535,
-      "dividend_yield": 5.19,
+      "dividend_yield": 5.15,
       "history": [
         {
           "date": "2022-11-17",
@@ -117498,8 +117498,8 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
-          "volume": 2049025
+          "close": 1.7000000476837158,
+          "volume": 2116376
         }
       ]
     },
@@ -129208,8 +129208,8 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
-          "volume": 2065591
+          "close": 4.179999828338623,
+          "volume": 2387726
         }
       ]
     },
@@ -129234,7 +129234,7 @@
       "pe_trailing": 19.750002,
       "pe_forward": 19.079823,
       "pb": 1.362069,
-      "dividend_yield": 4.14,
+      "dividend_yield": 4.11,
       "history": [
         {
           "date": "2017-01-02",
@@ -140918,7 +140918,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.5800000429153442,
           "volume": 4909064
         }
       ]
@@ -140944,7 +140944,7 @@
       "pe_trailing": 10.3125,
       "pe_forward": 10.999999,
       "pb": 1.482386,
-      "dividend_yield": 4.76,
+      "dividend_yield": 4.79,
       "history": [
         {
           "date": "2017-01-02",
@@ -152633,7 +152633,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.649999976158142,
           "volume": 1188360
         }
       ]
@@ -152659,7 +152659,7 @@
       "pe_trailing": 21.5,
       "pe_forward": 14.349277,
       "pb": 1.1824014,
-      "dividend_yield": 4.51,
+      "dividend_yield": 4.46,
       "history": [
         {
           "date": "2017-01-02",
@@ -164353,7 +164353,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 2.5799999237060547,
           "volume": 711974
         }
       ]
@@ -164379,7 +164379,7 @@
       "pe_trailing": 8.705882,
       "pe_forward": 6.580117,
       "pb": 4.2651296,
-      "dividend_yield": 4.79,
+      "dividend_yield": 4.73,
       "history": [
         {
           "date": "2025-10-15",
@@ -165633,7 +165633,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.4800000190734863,
           "volume": 1140843
         }
       ]
@@ -165683,7 +165683,7 @@
       "pe_trailing": 24.1,
       "pe_forward": null,
       "pb": 3.7509727,
-      "dividend_yield": 8.43,
+      "dividend_yield": 8.22,
       "history": [
         {
           "date": "2023-04-06",
@@ -169532,7 +169532,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 0.9639999866485596,
           "volume": 1482820
         }
       ]
@@ -181407,7 +181407,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 2.7899999618530273,
           "volume": 300
         }
       ]
@@ -181433,7 +181433,7 @@
       "pe_trailing": 20.181818,
       "pe_forward": null,
       "pb": 11.212121,
-      "dividend_yield": 3.23,
+      "dividend_yield": 3.25,
       "history": [
         {
           "date": "2017-01-02",
@@ -193182,7 +193182,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 2.2200000286102295,
           "volume": 859985
         }
       ]
@@ -193208,7 +193208,7 @@
       "pe_trailing": 30.625002,
       "pe_forward": 19.425943,
       "pb": 13.461539,
-      "dividend_yield": 2.31,
+      "dividend_yield": 2.32,
       "history": [
         {
           "date": "2023-12-07",
@@ -196357,8 +196357,8 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
-          "volume": 692902
+          "close": 2.450000047683716,
+          "volume": 767812
         }
       ]
     },
@@ -196383,7 +196383,7 @@
       "pe_trailing": 13.35,
       "pe_forward": 12.295082,
       "pb": 12.136364,
-      "dividend_yield": 5.26,
+      "dividend_yield": 5.24,
       "history": [
         {
           "date": "2024-05-09",
@@ -199112,7 +199112,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.3350000381469727,
           "volume": 3251240
         }
       ]
@@ -199138,7 +199138,7 @@
       "pe_trailing": null,
       "pe_forward": null,
       "pb": 7.0168066,
-      "dividend_yield": 1.39,
+      "dividend_yield": 1.42,
       "history": [
         {
           "date": "2017-01-02",
@@ -210982,7 +210982,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.6699999570846558,
           "volume": 620
         }
       ]
@@ -211008,7 +211008,7 @@
       "pe_trailing": 9.71875,
       "pe_forward": null,
       "pb": 0.96106297,
-      "dividend_yield": 5.92,
+      "dividend_yield": 5.9,
       "history": [
         {
           "date": "2017-01-02",
@@ -222712,7 +222712,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.5549999475479126,
           "volume": 1620714
         }
       ]
@@ -222738,7 +222738,7 @@
       "pe_trailing": 10.75,
       "pe_forward": null,
       "pb": 1.4566396,
-      "dividend_yield": 6.48,
+      "dividend_yield": 6.51,
       "history": [
         {
           "date": "2022-08-09",
@@ -227277,7 +227277,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 2.1500000953674316,
           "volume": 542361
         }
       ]
@@ -227303,7 +227303,7 @@
       "pe_trailing": 6.1666665,
       "pe_forward": 4.868421,
       "pb": 0.6934033,
-      "dividend_yield": 5.42,
+      "dividend_yield": 5.41,
       "history": [
         {
           "date": "2017-01-02",
@@ -238997,7 +238997,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 0.925000011920929,
           "volume": 6492734
         }
       ]
@@ -250707,7 +250707,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.690000057220459,
           "volume": 931314
         }
       ]
@@ -250733,7 +250733,7 @@
       "pe_trailing": 8.837501,
       "pe_forward": 7.07,
       "pb": 0.8538647,
-      "dividend_yield": 4.23,
+      "dividend_yield": 4.24,
       "history": [
         {
           "date": "2017-01-02",
@@ -262417,7 +262417,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 0.7070000171661377,
           "volume": 3447199
         }
       ]
@@ -262443,7 +262443,7 @@
       "pe_trailing": 24.538464,
       "pe_forward": 17.400316,
       "pb": 1.8187002,
-      "dividend_yield": 3.77,
+      "dividend_yield": 3.76,
       "history": [
         {
           "date": "2022-12-06",
@@ -266642,7 +266642,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 3.190000057220459,
           "volume": 62516
         }
       ]
@@ -266668,7 +266668,7 @@
       "pe_trailing": 16.0,
       "pe_forward": null,
       "pb": 2.6520803,
-      "dividend_yield": 3.49,
+      "dividend_yield": 3.44,
       "history": [
         {
           "date": "2017-01-02",
@@ -278477,7 +278477,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 32.0,
           "volume": 500
         }
       ]
@@ -290192,7 +290192,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.815000057220459,
           "volume": 96125
         }
       ]
@@ -302079,6 +302079,11 @@
           "date": "2026-12-30",
           "close": 5.949999809265137,
           "volume": 0
+        },
+        {
+          "date": "2026-12-31",
+          "close": 5.949999809265137,
+          "volume": 0
         }
       ]
     },
@@ -313899,6 +313904,11 @@
           "date": "2026-12-30",
           "close": 7.150000095367432,
           "volume": 5054
+        },
+        {
+          "date": "2026-12-31",
+          "close": 7.150000095367432,
+          "volume": 5054
         }
       ]
     },
@@ -325607,7 +325617,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.3949999809265137,
           "volume": 3913045
         }
       ]
@@ -337464,6 +337474,11 @@
           "date": "2026-12-30",
           "close": 19.0,
           "volume": 0
+        },
+        {
+          "date": "2026-12-31",
+          "close": 19.0,
+          "volume": 0
         }
       ]
     },
@@ -349262,6 +349277,11 @@
         },
         {
           "date": "2026-12-30",
+          "close": 9.75,
+          "volume": 20488
+        },
+        {
+          "date": "2026-12-31",
           "close": 9.75,
           "volume": 20488
         }
@@ -361107,7 +361127,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 5.949999809265137,
           "volume": 7886
         }
       ]
@@ -372914,6 +372934,11 @@
           "date": "2026-12-30",
           "close": 2.5999999046325684,
           "volume": 90
+        },
+        {
+          "date": "2026-12-31",
+          "close": 2.5999999046325684,
+          "volume": 90
         }
       ]
     },
@@ -384627,7 +384652,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 0.21699999272823334,
           "volume": 9929172
         }
       ]
@@ -396357,7 +396382,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.5149999856948853,
           "volume": 9317
         }
       ]
@@ -408207,7 +408232,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 0.24899999797344208,
           "volume": 20082974
         }
       ]
@@ -420067,7 +420092,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 70.0,
           "volume": 102
         }
       ]
@@ -431787,7 +431812,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.6649999618530273,
           "volume": 23433869
         }
       ]
@@ -431813,7 +431838,7 @@
       "pe_trailing": 10.0,
       "pe_forward": null,
       "pb": 0.98389983,
-      "dividend_yield": 3.83,
+      "dividend_yield": 3.95,
       "history": [
         {
           "date": "2017-12-20",
@@ -442427,7 +442452,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.100000023841858,
           "volume": 7000
         }
       ]
@@ -454324,6 +454349,11 @@
           "date": "2026-12-30",
           "close": 0.9179999828338623,
           "volume": 1059
+        },
+        {
+          "date": "2026-12-31",
+          "close": 0.9179999828338623,
+          "volume": 1059
         }
       ]
     },
@@ -460052,7 +460082,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 1.8200000524520874,
           "volume": 280
         }
       ]
@@ -460078,7 +460108,7 @@
       "pe_trailing": 5.849711,
       "pe_forward": null,
       "pb": 0.8258528,
-      "dividend_yield": 5.0,
+      "dividend_yield": 4.94,
       "history": [
         {
           "date": "2017-01-02",
@@ -471907,7 +471937,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 10.119999885559082,
           "volume": 946
         }
       ]
@@ -482212,7 +482242,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": null,
+          "close": 0.19200000166893005,
           "volume": 1645767
         }
       ]
